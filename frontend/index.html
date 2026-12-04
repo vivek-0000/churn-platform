@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ChurnSight</title><link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script></head>
+<body><div class="wrap"><header><h1>ChurnSight <small>Customer intelligence and churn prediction</small></h1><div class="row" style="margin:0"><label class="up">Upload CSV<input type="file" id="file" accept=".csv" hidden></label><span class="pill" id="health">connecting…</span></div></header><small class="hint">CSV columns: customer_id, tenure, contract, internet_service, autopay, monthly_charges, tickets_90d, usage_score, late_payments, churned (optional: signup_month). Uploading retrains the models.</small><div class="c" id="msg" hidden></div>
+<nav id="nav"></nav><main id="view"></main></div><script src="app.js"></script></body></html>

@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: churnsight
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: UPLOAD_PASSWORD
+        sync: false
